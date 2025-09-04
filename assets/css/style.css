@@ -1,0 +1,53 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background: #f3f3f3;
+    margin: 0;
+}
+
+.car {
+    position: relative;
+    width: 300px;
+    height: 180px;
+}
+
+/* سقف ماشین */
+.top {
+    position: absolute;
+    width: 150px;
+    height: 60px;
+    background-color: orange;
+    top: 0;
+    left: 75px; /* برای وسط قرار گرفتن سقف */
+}
+
+/* بدنه ماشین */
+.bottom {
+    position: absolute;
+    width: 300px;
+    height: 80px;
+    background-color: orange;
+    bottom: 40px; کمی بالا بیاوریم تا چرخ‌ها جا داشته باشند
+}
+
+/* چرخ‌ها */
+.wheel {
+    position: absolute;
+    width: 60px;
+    height: 60px;
+    background-color: #333;
+    border-radius: 50%; /* دایره شدن */
+    bottom: 0;
+}
+
+.wheel.left {
+    bottom: -20px;  
+    left: 30px;
+}
+
+.wheel.right {
+    bottom: -20px;
+    right: 30px;
+}
